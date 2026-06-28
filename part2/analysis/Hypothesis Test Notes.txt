@@ -1,0 +1,79 @@
+Hypothesis Test Notes
+
+Objective
+
+To determine whether the new onboarding campaign (Treatment group) performs better than the existing onboarding experience (Control group) in improving business performance.
+
+Primary Metric
+
+Paid Conversion Rate
+
+This metric was selected because the final business goal is to increase the number of users who become paying customers.
+
+
+Null Hypothesis H₀
+
+There is no significant difference in the Paid Conversion Rate between the Control group and the Treatment group.
+
+H₀:pTreatment​=pControl
+
+---
+
+ Alternative Hypothesis (H₁)
+
+The Treatment group has a **higher Paid Conversion Rate** than the Control group.
+
+H₁​:pTreatment​>pControl
+
+Type of Test
+
+One-tailed hypothesis test
+
+Reason:
+The business wants to know whether the new campaign performs better, not merely whether it is different.
+
+Significance Level
+
+α = 0.05 (5%)
+
+A p-value less than 0.05 will indicate that the Treatment performs significantly better than the Control group.
+
+
+
+Reason for Choosing Paid Conversion Rate
+
+* It directly measures business revenue growth.
+* It reflects whether users successfully become paying customers.
+* It is the final objective of the onboarding campaign.
+* Leadership will use this metric to decide whether to launch the Treatment experience to all users.
+
+
+
+Decision Rule
+
+* If (p-value < 0.05), reject the Null Hypothesis and recommend launching the Treatment.
+* If p-value ≥ 0.05, fail to reject the Null Hypothesis and continue with the existing onboarding experience until more evidence is collected.
+
+
+
+ Business Interpretation
+
+From the experiment summary:
+
+* Control Paid Conversion Rate = 3.17%
+* Treatment Paid Conversion Rate = 6.99%
+
+The Treatment group shows a noticeably higher conversion rate than the Control group.
+
+If statistical testing confirms this improvement (p-value < 0.05), the company should consider rolling out the new onboarding campaign while continuing to monitor guardrail metrics such as refund rate and support ticket rate.
+
+
+p-value < 0.05
+Reject the Null Hypothesis.
+
+The Treatment group shows a statistically significant improvement in Paid Conversion Rate.
+
+
+Decision: Reject  the  Null  Hypothesis.
+
+Conclusion: The Treatment group achieved a statistically significant improvement in Paid Conversion Rate. The new onboarding campaign is recommended for rollout while monitoring guardrail metrics such as refund rate and support ticket rate.

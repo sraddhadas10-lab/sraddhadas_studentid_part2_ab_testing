@@ -1,0 +1,35 @@
+Recommendation Memo
+
+Business Recommendation
+
+Objective
+
+Evaluate whether the new onboarding campaign (Treatment group) should be launched to all users.
+
+Key Findings
+
+* The Treatment group had 715 users, while the Control group had 693 users.
+* The Treatment group achieved a higher Landing Page Visit Rate.
+* The Trial Start Rate increased in the Treatment group.
+* The Paid Conversion Rate improved from approximately 3.17% (Control) to 6.99% (Treatment).
+* The Average Revenue per User was higher in the Treatment group.
+* The hypothesis test showed that the difference in Paid Conversion Rate is statistically significant (p-value < 0.05).
+* A slight increase in Support Ticket Rate was observed, so it should continue to be monitored after launch.
+
+Recommendation
+
+Based on the experiment results, the Treatment group outperformed the Control group on the primary business metric, Paid Conversion Rate.
+
+Since the improvement is statistically significant and revenue also increased, it is recommended to launch the new onboarding experience to all users.
+
+ Risks to Monitor
+
+* Refund Rate
+* Support Ticket Rate
+* Onboarding Completion Rate
+
+These guardrail metrics should be monitored after rollout to ensure the improved conversion does not negatively affect user experience.
+
+ Final Decision
+
+Recommendation:Launch the Treatment onboarding experience for all users while continuously monitoring the guardrail metrics to maintain customer satisfaction and business performance.
